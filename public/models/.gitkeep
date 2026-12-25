@@ -1,0 +1,2 @@
+# Place local Food-101 ONNX models here (e.g., mobilenetv3_food101.onnx or mobilenet_v2_food101.onnx)
+# Run `npm run download-model` to pre-fetch the default open-source ONNX model for 100% offline use.
